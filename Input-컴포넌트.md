@@ -1,4 +1,4 @@
-# Input 컴포넌트 `/Inputs`
+# `/Inputs`
 
 <br />
 
