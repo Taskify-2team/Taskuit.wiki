@@ -2,7 +2,7 @@
 
 <br />
 
-## 글자 앞 원 `/CircleChip.tsx`
+## 글자 앞 Circle 칩 `/CircleChip.tsx`
 
 <img width="30" alt="스크린샷 2024-06-05 오후 3 51 18" src="https://github.com/Taskify-2team/Taskify/assets/105799083/47dbd699-35ca-470f-8710-b06ed284fa8c">
 
