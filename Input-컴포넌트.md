@@ -38,12 +38,12 @@
 
 ## 프로필이미지 Input `/ProfileImageInput.tsx`
 
-<img width="450" alt="스크린샷 2024-06-05 오후 3 35 45" src="https://github.com/Taskify-2team/Taskify/assets/105799083/b11ffbd5-d9c2-4282-88a5-d37c770d36c2">
+<img width="250" alt="스크린샷 2024-06-05 오후 3 35 45" src="https://github.com/Taskify-2team/Taskify/assets/105799083/b11ffbd5-d9c2-4282-88a5-d37c770d36c2">
 
 ## 담당자 DropDown `/DropDownMenu.tsx`
 
-<img width="450" alt="스크린샷 2024-06-05 오후 3 37 24" src="https://github.com/Taskify-2team/Taskify/assets/105799083/00d95a47-9ba5-4066-a087-ccc0e085a607">
+<img width="250" alt="스크린샷 2024-06-05 오후 3 37 24" src="https://github.com/Taskify-2team/Taskify/assets/105799083/00d95a47-9ba5-4066-a087-ccc0e085a607">
 
 ## 상태 DropDown `/DropDownInputMenu.tsx`
 
-<img width="450" alt="스크린샷 2024-06-05 오후 3 38 51" src="https://github.com/Taskify-2team/Taskify/assets/105799083/671876c3-4312-4203-987b-8778671b36de">
+<img width="250" alt="스크린샷 2024-06-05 오후 3 38 51" src="https://github.com/Taskify-2team/Taskify/assets/105799083/671876c3-4312-4203-987b-8778671b36de">
