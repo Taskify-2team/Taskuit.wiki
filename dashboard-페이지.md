@@ -1,5 +1,3 @@
-# dashboard 페이지
-
 - 경로 `/dashboard/${dashboardId}`
 
 <br />
