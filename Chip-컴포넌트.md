@@ -1,4 +1,4 @@
-# Chip 컴포넌트 `/Chips`
+# `/Chips`
 
 <br />
 
