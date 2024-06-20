@@ -16,6 +16,8 @@
 
 #### <a href='https://github.com/Taskify-2team/Taskuit/wiki/%EA%B3%B5%ED%86%B5-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%E2%80%90-%EC%83%81%EB%8B%A8-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EB%B0%94'>Header</a>
 
+#### <a href='https://github.com/Taskify-2team/Taskuit/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%E2%80%90-modal'>Modal</a>
+
 <br />
 
 ## 페이지 컴포넌트
@@ -25,3 +27,4 @@
 #### <a href='https://github.com/Taskify-2team/Taskuit/wiki/Page-%E2%80%90-SignUp'>SignUp</a>
 
 <br />
+
